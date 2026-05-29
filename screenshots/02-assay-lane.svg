@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860">
+    <rect width="1400" height="860" fill="#070a0f"/>
+    <rect x="28" y="28" width="1344" height="804" rx="30" fill="#0a1426" stroke="rgba(120,255,170,.18)"/>
+    <rect x="58" y="58" width="1284" height="110" rx="24" fill="#0b1220" stroke="rgba(120,255,170,.12)"/>
+    <text x="94" y="96" fill="#37ff8b" font-size="14" font-weight="700" font-family="Consolas, monospace">
+<tspan x="94" dy="0">ASSAY LANE</tspan>
+</text>
+    <text x="94" y="140" fill="#f5f7ff" font-size="38" font-weight="700" font-family="Georgia, serif">
+<tspan x="94" dy="0">Assay Lane</tspan>
+</text>
+    <text x="94" y="188" fill="#b8c6db" font-size="18" font-weight="400" font-family="Inter,Segoe UI,Arial">
+<tspan x="94" dy="0">Named ownership and next actions across batch evidence, calibration, stability, variance,</tspan>
+<tspan x="94" dy="22">and final release control families.</tspan>
+</text>
+    
+    
+    <rect x="58" y="206" width="620" height="250" rx="20" fill="#0b1220" stroke="rgba(120,255,170,.18)" />
+    <text x="86" y="242" fill="#19c7ff" font-size="12" font-weight="700" font-family="Consolas, monospace">
+<tspan x="86" dy="0">BATCH EVIDENCE LANE</tspan>
+</text>
+    <text x="86" y="288" fill="#f5f7ff" font-size="30" font-weight="700" font-family="Georgia, serif">
+<tspan x="86" dy="0">Batch evidence lane</tspan>
+</text>
+    <text x="86" y="338" fill="#b8c6db" font-size="16" font-weight="400" font-family="Inter,Segoe UI,Arial">
+<tspan x="86" dy="0">Manufacturing QA owns batch packet</tspan>
+<tspan x="86" dy="20">continuity, custody, and release-</tspan>
+<tspan x="86" dy="20">document completeness before</tspan>
+<tspan x="86" dy="20">results move downstream.</tspan>
+</text>
+    
+    
+    <rect x="708" y="206" width="634" height="250" rx="20" fill="#0b1220" stroke="rgba(120,255,170,.18)" />
+    <text x="736" y="242" fill="#ffcc66" font-size="12" font-weight="700" font-family="Consolas, monospace">
+<tspan x="736" dy="0">INSTRUMENT READINESS</tspan>
+</text>
+    <text x="736" y="288" fill="#f5f7ff" font-size="30" font-weight="700" font-family="Georgia, serif">
+<tspan x="736" dy="0">Instrument readiness</tspan>
+</text>
+    <text x="736" y="338" fill="#b8c6db" font-size="16" font-weight="400" font-family="Inter,Segoe UI,Arial">
+<tspan x="736" dy="0">Assay Operations keeps calibration</tspan>
+<tspan x="736" dy="20">freshness, instrument drift, and</tspan>
+<tspan x="736" dy="20">final release dependencies on one</tspan>
+<tspan x="736" dy="20">lane.</tspan>
+</text>
+    
+    
+    <rect x="58" y="488" width="620" height="294" rx="20" fill="#0b1220" stroke="rgba(120,255,170,.18)" />
+    <text x="86" y="524" fill="#b88cff" font-size="12" font-weight="700" font-family="Consolas, monospace">
+<tspan x="86" dy="0">STABILITY AND VARIANCE LANE</tspan>
+</text>
+    <text x="86" y="570" fill="#f5f7ff" font-size="30" font-weight="700" font-family="Georgia, serif">
+<tspan x="86" dy="0">Stability and</tspan>
+<tspan x="86" dy="37">variance lane</tspan>
+</text>
+    <text x="86" y="620" fill="#b8c6db" font-size="16" font-weight="400" font-family="Inter,Segoe UI,Arial">
+<tspan x="86" dy="0">Analytical Development sees</tspan>
+<tspan x="86" dy="20">stability bridges, assay yield</tspan>
+<tspan x="86" dy="20">variance, and second-pass</tspan>
+<tspan x="86" dy="20">analytical review in one glance.</tspan>
+</text>
+    
+    
+    <rect x="708" y="488" width="634" height="294" rx="20" fill="#0b1220" stroke="rgba(120,255,170,.18)" />
+    <text x="736" y="524" fill="#37ff8b" font-size="12" font-weight="700" font-family="Consolas, monospace">
+<tspan x="736" dy="0">FINAL RELEASE LANE</tspan>
+</text>
+    <text x="736" y="570" fill="#f5f7ff" font-size="30" font-weight="700" font-family="Georgia, serif">
+<tspan x="736" dy="0">Final release lane</tspan>
+</text>
+    <text x="736" y="620" fill="#b8c6db" font-size="16" font-weight="400" font-family="Inter,Segoe UI,Arial">
+<tspan x="736" dy="0">Synthetic packet IDs keep the</tspan>
+<tspan x="736" dy="20">release story concrete: blocker,</tspan>
+<tspan x="736" dy="20">owner, decision note, and next</tspan>
+<tspan x="736" dy="20">checkpoint without overclaiming</tspan>
+<tspan x="736" dy="20">compliance.</tspan>
+</text>
+    
+    
+    </svg>
