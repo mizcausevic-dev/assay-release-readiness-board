@@ -30,6 +30,37 @@ public static class RenderService
             <div class="src"><div class="src-name">monetization path</div><div class="src-tit">Hosted preview planned · Embedded by engagement</div><p>The free surface proves the operator model; the commercial path is an embedded release-readiness module for regulated assay workflows.</p></div>
           </div>
         </section>
+        <section class="section">
+          <div class="sh"><h2>Product depth</h2><div class="note">what this actually does</div></div>
+          <div class="depth-grid">
+            <article class="depth-card">
+              <div class="ppri">assay release operating system</div>
+              <h3>Assay Release Readiness Board turns release evidence into a QA-safe decision packet.</h3>
+              <p>It gives quality systems, assay operations, analytical development, manufacturing QA, and executive reviewers one shared surface before calibration gaps, stability evidence drift, variance findings, or incomplete release signoff delay the next lot handoff.</p>
+              <ul>
+                <li>Non-technical leaders see which release packets are unsafe to advance and what evidence is missing.</li>
+                <li>Technical and quality teams see the data contract: assay lanes, readiness gates, variance watch, release packets, owners, and verification status.</li>
+                <li>go-to-market teams can explain regulated workflow discipline, faster packet repair, and audit-readable release posture without overclaiming compliance.</li>
+              </ul>
+            </article>
+            <article class="depth-card">
+              <div class="ppri">operating workflow</div>
+              <div class="workflow">
+                <div class="step"><b>1. Model the release lane.</b><br>Capture assay family, batch evidence, calibration state, stability attachments, variance pressure, and QA owner.</div>
+                <div class="step"><b>2. Score the readiness gate.</b><br>Separate fresh, watch, and blocking gaps before the lot reaches downstream clinical, manufacturing, or commercial handoff.</div>
+                <div class="step"><b>3. Route the packet.</b><br>Turn each gap into one owner, one proof artifact, and one release-safe next action.</div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section class="section">
+          <div class="sh"><h2>What these repos have in common</h2><div class="note">shared Kinetic Gain pattern</div></div>
+          <div class="board">
+            <article class="pcard"><div class="ptop"><div class="pnum">01</div><div class="ppri">OPERATING LANE</div></div><h3>Risk, owner, proof, next action.</h3><p class="pdesc">Each surface turns a messy operational domain into a compact decision lane that leaders, operators, and technical teams can inspect together.</p></article>
+            <article class="pcard"><div class="ptop"><div class="pnum">02</div><div class="ppri">SAFE DEMO DATA</div></div><h3>Representative data, no live secrets.</h3><p class="pdesc">The repos use synthetic records and public-safe evidence shapes only. No patient, sample, lab, customer, credential, or proprietary assay data belongs in the public proof surface.</p></article>
+            <article class="pcard"><div class="ptop"><div class="pnum">03</div><div class="ppri">BUYER-READABLE</div></div><h3>Built for GTM and diligence.</h3><p class="pdesc">The same page has to make sense to a founder, CFO, quality lead, product owner, engineer, and investor reviewer without requiring a private walkthrough.</p></article>
+          </div>
+        </section>
         """
     );
 
@@ -211,6 +242,7 @@ public static class RenderService
             .stack{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}@media (max-width:1100px){.stack{grid-template-columns:repeat(2,1fr)}}@media (max-width:640px){.stack{grid-template-columns:1fr}} .src{border-radius:16px;padding:16px}.src-name{font-family:var(--mono);font-size:11px;color:var(--bert);letter-spacing:.2em;text-transform:uppercase}.src-tit{margin:8px 0 6px;font-size:17px;font-weight:600}
             .ttbl{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}.ttbl th,.ttbl td{padding:13px 14px;text-align:left;font-size:13.5px;vertical-align:top}.ttbl thead th{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted2);border-bottom:1px solid var(--line);background:rgba(11,18,32,.5)}.ttbl td,.ttbl td *{color:var(--muted)}.ttbl b{color:var(--text)}
             .board{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}@media (max-width:1000px){.board{grid-template-columns:1fr}} .pcard{border-radius:16px;padding:18px 20px;display:flex;flex-direction:column}.ptop{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.pnum{font-family:var(--mono);font-size:22px;font-weight:600;color:var(--bert)}.ppri{font-size:10px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);color:var(--bert);letter-spacing:.14em;background:rgba(55,255,139,.06)}.pcard h3{margin:6px 0 8px;font-size:19px}.check{list-style:none;padding:0;margin:0 0 14px}.check li{display:grid;grid-template-columns:18px 1fr;gap:10px;padding:6px 0;font-size:13.5px;color:var(--muted)}.check li:before{content:"";width:14px;height:14px;border:1px solid var(--line);border-radius:3px;background:rgba(6,10,18,.4);margin-top:3px}
+            .depth-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}@media (max-width:900px){.depth-grid{grid-template-columns:1fr}}.depth-card{border:1px solid rgba(25,199,255,.2);border-radius:18px;padding:18px;background:linear-gradient(135deg,rgba(11,18,32,.90),rgba(12,24,42,.68));box-shadow:var(--shadow)}.depth-card h3{margin:8px 0 8px;font-size:24px}.depth-card p,.depth-card li,.step{color:var(--muted);line-height:1.6}.depth-card ul{margin:12px 0 0;padding-left:18px}.depth-card li::marker{color:var(--bert)}.workflow{display:grid;gap:10px;margin-top:12px}.step{border:1px solid var(--line2);border-radius:14px;padding:12px;background:rgba(6,10,18,.35)}.step b{color:var(--text)}
             .st{font-size:10px;padding:4px 9px;border-radius:6px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;display:inline-block}.st.green{color:var(--bert)}.st.yellow{color:var(--warn)}.st.red{color:var(--bad)}.st.info{color:var(--bert2)}
             .footer{margin-top:30px;padding-top:14px;border-top:1px dashed var(--line2);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-family:var(--mono);font-size:11px;color:var(--muted2);letter-spacing:.08em} code{font-size:12px;color:var(--bert2);background:rgba(25,199,255,.08);padding:1px 6px;border-radius:5px;border:1px solid rgba(25,199,255,.18)}
           </style>
@@ -241,7 +273,7 @@ public static class RenderService
             {{{body}}}
             <div class="footer">
               <div>assay-release-readiness-board · synthetic sample data only</div>
-              <div>routes: / · /assay-lane · /readiness-gates · /variance-watch · /verification · /docs</div>
+              <div><a href="/docs">Docs</a> · <a href="/verification">Verification</a> · <a href="https://github.com/mizcausevic-dev/assay-release-readiness-board">Repo</a> · <a href="https://portfolio.kineticgain.com/">Portfolio</a> · <a href="https://suite.kineticgain.com/">Suite</a> · <a href="https://www.linkedin.com/in/miz-causevic/">LinkedIn</a> · <a href="https://kineticgain.com/">Kinetic Gain</a></div>
             </div>
           </div>
         </body>

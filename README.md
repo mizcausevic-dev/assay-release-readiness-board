@@ -11,6 +11,27 @@ This repo is the public proof surface for that pattern:
 - `Hosted preview planned` for a browser-based assay release-readiness board
 - `Embedded by engagement` for teams that need the routing model inside a regulated assay or lot-release workflow
 
+## Product depth
+
+Assay Release Readiness Board turns release evidence into a QA-safe decision packet. It gives quality systems, assay operations, analytical development, manufacturing QA, and executive reviewers one shared surface before calibration gaps, stability evidence drift, variance findings, or incomplete release signoff delay the next lot handoff.
+
+- Non-technical leaders see which release packets are unsafe to advance and what evidence is missing.
+- Technical and quality teams see the data contract: assay lanes, readiness gates, variance watch, release packets, owners, and verification status.
+- go-to-market teams can explain regulated workflow discipline, faster packet repair, and audit-readable release posture without overclaiming compliance.
+
+## What these repos have in common
+
+- **Risk, owner, proof, next action:** each surface turns a messy operational domain into a compact decision lane that leaders, operators, and technical teams can inspect together.
+- **Representative data, no live secrets:** the repos use synthetic records and public-safe evidence shapes only. No patient, sample, lab, customer, credential, or proprietary assay data belongs in the public proof surface.
+- **Buyer-readable GTM:** the same page has to make sense to a founder, CFO, quality lead, product owner, engineer, and investor reviewer without requiring a private walkthrough.
+- **Evidence before claims:** every route points back to concrete artifacts, gates, and review posture so the story is inspectable rather than just positioned.
+
+## Operating workflow
+
+1. Model the release lane: capture assay family, batch evidence, calibration state, stability attachments, variance pressure, and QA owner.
+2. Score the readiness gate: separate fresh, watch, and blocking gaps before the lot reaches downstream clinical, manufacturing, or commercial handoff.
+3. Route the packet: turn each gap into one owner, one proof artifact, and one release-safe next action.
+
 ## What it includes
 
 - ASP.NET Core minimal API in C#
